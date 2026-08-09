@@ -1,4 +1,4 @@
-# ਦਵਾ ਸਾਥੀ · Dawa Saathi
+## ਮੇਡੋਰਾ · MEDORA · मेडोरा
 
 A voice-based medicine explanation assistant for low-literacy patients, in **Punjabi, Hindi, and English**.
 
